@@ -7,7 +7,7 @@ Po kliknięciu pojawia się małe okienko, w którym wpisujesz pełną nazwę pl
 
 Nie trzeba już tworzyć „Nowego dokumentu tekstowego”, zmieniać mu nazwy i potwierdzać ostrzeżenia o zmianie rozszerzenia.
 
-!\[Zrzut ekranu](screenshot.png)
+![Zrzut ekranu](screenshot.png)
 
 ## Możliwości
 
